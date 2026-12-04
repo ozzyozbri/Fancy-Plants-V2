@@ -620,11 +620,13 @@ table {
     footer {
         background-color: var(--green-color);
         font-family: var(--font-body);
-        display: grid;
-        grid-template-columns: repeat(5, max-content);
+        display: flex;
+        justify-content: center;
         align-items: center;
-        gap: 75px;
-        padding: 15px;
+        gap: 60px;
+        list-style: none;
+        padding: 0;
+        margin: 0;
     }
 
 
@@ -681,5 +683,60 @@ table {
 
     .hamburger {
         display: none;
+    }
+    /* Footer Styling */
+    footer {
+        background-color: var(--green-color);
+        font-family: var(--font-body);
+        display: grid;
+        grid-template-columns: repeat(5, max-content);
+        align-items: center;
+        gap: 75px;
+        padding: 15px;
+    }
+
+    #contactUs {
+        position: relative;
+        display: inline-block;
+        padding-bottom: 50px;
+    }
+
+    #contactUs h3 {
+        font-weight: bold;
+        position:absolute;
+        top: 50%;
+        left: 36%;
+        transform: translate(-50%, -120%);
+    }
+
+    #contactUs span {
+        display: block;
+        text-align: center;
+    }
+
+    #contactUs .button {
+        position:absolute;
+        top: 50%;
+        left: 36%;
+        transform: translate(-50%, 40%);
+        background-color: var(--cream);
+        padding: 10px;
+        padding-left: 20px;
+        padding-right: 20px;
+        border-radius: 10px;
+        font-family: var(--font-heading);
+    }
+
+    /* Footer Styling */
+    footer {
+        background-color: var(--green-color);
+        font-family: var(--font-body);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 60px;
+        list-style: none;
+        padding: 0;
+        margin: 0;
     }
 }
