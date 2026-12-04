@@ -1,0 +1,18 @@
+HTML: 
+Add skip to content
+Add Links to page content
+Create Image Carousel
+Add Responsive Elements
+Create Custom Flavicon
+
+
+
+CSS: 
+
+
+Things to focus on: 
+-Accessibility
+-SEO
+- Check Extra Large carousel timing
+
+   

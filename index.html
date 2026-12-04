@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fancy Plants</title>
+  <meta name="author" content="Bri Osborn">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="apple-touch-icon" sizes="180x180" href="Images\Logo\Flavicon\favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="Images\Logo\Flavicon\favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="Images\Logo\Flavicon\favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<header class="navbar">
+    <!--FIX: ADD Skip to content-->
+    <div class="logo"><img src="Images\Logo\Logo-ColorSplash.svg" alt="Fancy Plants Logo" class="logo"></div>
+    <!--Navigation-->
+    <nav>
+        <div class="hamburger">
+            <i class="material-icons">☰</i>
+        </div>
+        <div class="sr-only"><h2>Main Navigation</h2></div>
+        <ul id="nav-links" class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="#">Resources</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main>
+    <!--Welcome Section (For Hero images or basic)-->
+    <section id="welcome">
+        <img src="Images\Motifs\WelcomeBanner-Square copy.png" alt="Welcome Banner" class="welcome">
+    </section>
+
+    <div class="information">
+            <!--Who we are section-->
+        <div id="whoWeAreWrapper">
+            <section id="whoWeAre">
+                <h2>Who we are</h2>
+                <p>We are a quaint, welcoming plant boutique and gift shop located in the Historic Downtown District of Oneonta, Alabama. Whether you are new or a plant novice, we are here to bring whimsy and nature into your modern home.</p>
+            </section>
+        </div>
+
+        <!--Visit Us section-->
+        <div id="visitUsWrapper">
+            <section id="visitUs">
+                <h2>Visit Us</h2>
+                <p>We are located at 215 1st Ave E, Oneonta, AL 35121 </p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3309.844586817592!2d-86.47793252596591!3d33.94512512338161!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x888991ee109c7cfd%3A0x7b430b0e5830cd0f!2sFancy%20Plants!5e0!3m2!1sen!2sus!4v1794863281963!5m2!1sen!2sus" width="250" height="175" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </section>
+        </div>
+    </div>
+</main>
+
+<body>
+  <!--You Deserve a plant section-->
+  <section id="youDeserveAPlant">
+    <h2>You deserve a plant!</h2>
+    <p>Leave with a beautiful plant and the confidence to keep it alive by attending our workshops.</p>
+    <a href="#" class="button">Upcoming Events</a>
+  </section>
+
+  <!--Image Carousel-->
+  <section id="photoCarousel">
+    <div class="carousel-track">
+        <!--Original Images-->
+        <img src="Images\Photos\store front.jpg" alt="Store Front">
+        <img src="Images\Photos\FlowersTwo.jpg" alt="Money plant">
+        <img src="Images\Photos\flowersThree.jpg" alt="Flowers on sidewalk storefront">
+        <img src="Images\Photos\flowersFour.jpg" alt="Cabbage and wild flowers">
+        <img src="Images\Photos\Plants1.jpg" alt="Birds Nest Fern and Snake plant on table">
+        <img src="Images\Photos\flowersOne.jpg" alt="Flowers in front of sign">
+
+        <!--Duplicates for Loop-->
+        <img src="Images\Photos\store front.jpg" alt="Store Front">
+        <img src="Images\Photos\FlowersTwo.jpg" alt="Money plant">
+        <img src="Images\Photos\flowersThree.jpg" alt="Flowers on sidewalk storefront">
+        <img src="Images\Photos\flowersFour.jpg" alt="Cabbage and wild flowers">
+        <img src="Images\Photos\Plants1.jpg" alt="Birds Nest Fern and Snake plant on table">
+        <img src="Images\Photos\flowersOne.jpg" alt="Flowers in front of sign">
+    </div>
+    
+  </section>
+
+  <!--Contact Us Section-->
+  <section id="contactUs">
+    <h3>We'd love to hear <span>from you!</span></h3>
+    <a href="#" class="button">Contact Us</a>
+    <img src="Images/Motifs/hazelThink.svg" alt="Hazel the shop cat">
+  </section>
+  
+  <footer>
+    <p>215 1st Ave E, Oneonta AL, 35121</p>
+    <p>205-237-1772</p>
+    <img src="Images\Logo\Logo-ColorSplash.svg" alt="Fancy Plants Logo" class="logo" id="notText1">
+    <a href="mailto:fancyplantsoneonta@gmail.com" class="mailToItem">fancyplantsoneonta@gmail.com</a>
+    <a href="https://www.facebook.com/fancyplantsoneonta/"><img src="Images\Socials\facebook.svg" alt="Facebook Logo" class="facebookLogo"></a>
+  </footer>
+</body>
+</html>
